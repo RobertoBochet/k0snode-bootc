@@ -9,7 +9,7 @@ repos:
         stages: [commit-msg]
         language: node
         additional_dependencies:
-          - "@commitlint/config-conventional@21.2.4"
+          - "@commitlint/config-conventional@21.3.0"
           - "commitlint-plugin-function-rules@5.0.1"
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v6.0.0
@@ -22,7 +22,7 @@ repos:
       - id: actionlint
         language: golang
         additional_dependencies:
-          - github.com/wasilibs/go-shellcheck/cmd/shellcheck@v0.11.1
+          - github.com/wasilibs/go-shellcheck/cmd/shellcheck@v0.12.0
   - repo: https://github.com/renovatebot/pre-commit-hooks
     rev: 44.264.1
     hooks:
