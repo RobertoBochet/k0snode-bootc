@@ -1,6 +1,6 @@
 FROM quay.io/almalinuxorg/almalinux-bootc:10.3-20261208-amd64_v2@sha256:a7931a924fca07cff77d523f1f44e1eec392d59f577ac98d9443a4df1f8ef39f
 
-ARG K0S_VERSION=v1.37.2+k0s.1
+ARG K0S_VERSION=v1.37.3+k0s.0
 
 ARG TARGETARCH
 
