@@ -1,4 +1,4 @@
-FROM quay.io/almalinuxorg/almalinux-bootc:10.3-20261216-amd64_v2@sha256:815eec62de2323f9f571cfab0006571d91847dc84843ea7aa16cbf0138c8e3e1
+FROM quay.io/almalinuxorg/almalinux-bootc:10.3-20261217-amd64_v2@sha256:5b4f9a799cc979b462c83da964e5727904a486599a76a439220dc46119c7962b
 
 ARG K0S_VERSION=v1.37.4+k0s.0
 
